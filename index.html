@@ -2,20 +2,36 @@
 <html lang="uk">
 <head>
 <meta charset="UTF-8">
-<title>FreedConn KY Pro — мотогарнітура</title>
+<title>FreedConn KY Pro — Мото Bluetooth гарнітура</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <style>
-body {font-family: Arial; background:#0b0f14; color:#fff; margin:0;}
-.hero {padding:40px 20px; text-align:center; background:#111;}
-.hero h1 {font-size:32px;}
-.price {color:#00ff9c; font-size:28px;}
-.container {max-width:600px; margin:auto; padding:20px;}
-input, button {
- width:100%; padding:14px; margin:10px 0;
- border-radius:8px; border:none; font-size:16px;
-}
-button {background:#00ff9c; color:#000; font-weight:bold; cursor:pointer;}
-.block {background:#161b22; padding:20px; border-radius:10px; margin:20px 0;}
+body {margin:0;font-family:Arial;background:#0b0f14;color:#fff;}
+.container{max-width:900px;margin:auto;padding:20px;}
+.hero{background:#111;padding:40px 20px;text-align:center;}
+.hero h1{font-size:36px;margin-bottom:10px;}
+.hero p{font-size:18px;color:#ccc;}
+
+.price-box{margin:20px 0;}
+.old-price{text-decoration:line-through;color:#888;font-size:20px;}
+.new-price{color:#00ff9c;font-size:34px;font-weight:bold;}
+
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:30px 0;}
+.gallery img{width:100%;border-radius:12px;}
+.gallery img:first-child{grid-column:1/3;}
+
+.block{background:#161b22;padding:25px;border-radius:14px;margin:25px 0;}
+h2{color:#00ff9c;}
+
+input,button{width:100%;padding:14px;font-size:16px;border-radius:10px;border:none;margin-top:10px;}
+button{background:#00ff9c;color:#000;font-weight:bold;cursor:pointer;}
+
+ul{padding-left:20px;}
+li{margin:6px 0;}
+
+.order-box{background:#00ff9c;color:#000;padding:25px;border-radius:16px;}
+.order-box h2{color:#000;}
+#status{margin-top:10px;}
 </style>
 </head>
 
@@ -23,30 +39,57 @@ button {background:#00ff9c; color:#000; font-weight:bold; cursor:pointer;}
 
 <div class="hero">
   <h1>FreedConn KY Pro</h1>
-  <p>Мото Bluetooth гарнітура 8 в 1</p>
-  <div class="price">2 490 грн</div>
+  <p>Професійна Bluetooth мотогарнітура для звʼязку, музики та навігації</p>
+
+  <div class="price-box">
+    <div class="old-price">2499 грн</div>
+    <div class="new-price">1960 грн</div>
+  </div>
 </div>
 
 <div class="container">
 
-<div class="block">
-<h3>🔥 Переваги</h3>
-<ul>
-<li>Bluetooth 5.0</li>
-<li>Інтерком до 6 мотоциклів</li>
-<li>До 1200 м</li>
-<li>FM радіо</li>
-<li>Hi-Fi звук</li>
-<li>Шумопоглинання</li>
-<li>Водозахист</li>
-</ul>
+<div class="gallery">
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
 </div>
 
 <div class="block">
-<h3>🛒 Замовити зі знижкою</h3>
+<h2>FreedConn KY Pro — максимум комфорту на мотоциклі</h2>
+<p>
+FreedConn KY Pro — це сучасна Bluetooth гарнітура, створена спеціально для мотоциклістів. Вона дозволяє спілкуватися з іншими райдерами, слухати музику, приймати дзвінки та користуватися GPS-навігацією без необхідності знімати шолом.
+</p>
+<p>
+Завдяки потужному Bluetooth-модулю гарнітура забезпечує стабільний звʼязок на відстані до 1200 метрів. Вбудована система шумопоглинання DSP фільтрує вітер та дорожні шуми, забезпечуючи чистий голос навіть на високій швидкості.
+</p>
+<p>
+Акумулятор великої ємності дозволяє працювати до 20 годин у режимі розмови або прослуховування музики та до 10 днів у режимі очікування. Пристрій можна використовувати навіть під час зарядки.
+</p>
+<p>
+Корпус має захист від води та пилу, тому FreedConn KY Pro ідеально підходить для подорожей у будь-яку погоду.
+</p>
+</div>
+
+<div class="block">
+<h2>Основні переваги</h2>
+<ul>
+<li>Bluetooth 5.0 — стабільний сигнал</li>
+<li>Інтерком до 6 мотоциклістів</li>
+<li>Дальність звʼязку до 1200 м</li>
+<li>FM-радіо та музика зі смартфона</li>
+<li>Активне шумопоглинання</li>
+<li>До 20 годин роботи</li>
+<li>Захист від дощу та пилу</li>
+<li>Сумісний з Android та iPhone</li>
+</ul>
+</div>
+
+<div class="order-box">
+<h2>Замовити FreedConn KY Pro зі знижкою</h2>
 <input id="name" placeholder="Ваше імʼя">
 <input id="phone" placeholder="Телефон">
-<button onclick="sendOrder()">Замовити</button>
+<button onclick="sendOrder()">Оформити замовлення</button>
 <p id="status"></p>
 </div>
 
